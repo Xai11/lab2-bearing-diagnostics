@@ -1,0 +1,13 @@
+split,label,recordings,windows
+train,Normal,2,88
+train,IR,6,354
+train,OR,6,354
+train,B,6,354
+val,Normal,1,59
+val,IR,3,177
+val,OR,3,177
+val,B,3,177
+test,Normal,1,59
+test,IR,3,178
+test,OR,3,177
+test,B,3,177
